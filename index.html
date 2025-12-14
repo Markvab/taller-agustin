@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Taller Agustín</title>
+
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="nav">
+  <div class="brand">
+    <img src="img/logo.png" alt="Logo Taller Agustín">
+    <span>Taller Agustín</span>
+  </div>
+
+  <ul class="menu">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header id="inicio" class="hero">
+  <h1>Taller Agustín</h1>
+  <p>Reparación y venta de electrodomésticos con garantía.</p>
+  <a id="whatsappBtn" class="button" href="#" target="_blank">
+    Contactar por WhatsApp
+  </a>
+</header>
+
+<!-- ===== SERVICIOS ===== -->
+<section id="servicios" class="section">
+  <h2>Servicios</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Reparaciones</h3>
+      <div id="reparaciones-list" class="grid"></div>
+    </div>
+
+    <div class="card">
+      <h3>Venta</h3>
+      <div id="venta-list" class="grid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NOSOTROS ===== -->
+<section id="nosotros" class="section">
+  <h2>Nosotros</h2>
+  <p>Somos un taller especializado en las reparaciones de electrodomésticos ofrecemos servicios a domicilios y garantía.</p>
+</section>
+
+<!-- ===== CONTACTO ===== -->
+<section id="contacto" class="section">
+  <h2>Contacto</h2>
+  <p id="contact-info"></p>
+  <p>Facebook: <a id="fb-link" target="_blank">Visitar</a></p>
+</section>
+
+<footer class="footer">
+  <small>&copy; <span id="year"></span> Taller Agustín</small>
+</footer>
+
+<!-- ===== MODAL ===== -->
+<div id="productModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+
+    <h2 id="modal-title"></h2>
+
+    <div id="modal-images" class="modal-images"></div>
+
+    <p><strong>Precio:</strong> <span id="modal-price"></span></p>
+    <p><strong>Garantía:</strong> <span id="modal-warranty"></span></p>
+    <p id="modal-description"></p>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

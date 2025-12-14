@@ -1,0 +1,260 @@
+[
+  {
+    "id": "R001",
+    "name": "Resistencia para olla de presión eléctrica 1000W.",
+    "price": 7500.00,
+    "images": [
+      "img/resistencia100.jpg",
+      "img/resistencia1001.jpg",
+      "img/resistencia1002.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "10 días",
+    "description": "Resistencia original para ollas de 1000W."
+  },
+  {
+    "id": "R002",
+    "name": "Resistencia para olla de presión eléctrica 900W",
+    "price": 7500.00,
+    "images": [
+      "img/resistencia900.jpg",
+      "img/resistencia9001.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "10 días",
+    "description": "Resistencia original para ollas de 900W."
+  },
+  {
+    "id": "R003",
+    "name": "Presostato para cualquier modelo de olla reina.",
+    "price": 2000.00,
+    "images": [
+      "img/presostato.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+  {
+    "id": "R004",
+    "name": "Juntas para ollas multipropósito de 4 y 5 litros",
+    "price": 2500.00,
+    "images": [
+      "img/juntas.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+  {
+    "id": "R004",
+    "name": "Taimer mecánico para Ollas multipropósito de 90 y 60 minutos.",
+    "price": 2500.00,
+    "images": [
+      "img/reloj90.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+  {
+    "id": "R005",
+    "name": "Taimer eléctrico para Ollas multipropósito de 90, 60 y 30 minutos.",
+    "price": 2500.00,
+    "images": [
+      "img/reloj30.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+  {
+    "id": "R006",
+    "name": "blog de conexión para cable de entrada.",
+    "price": 1000.00,
+    "images": [
+      "img/blog.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+  {
+    "id": "R007",
+    "name": "Platino de olla arrocera.",
+    "price": 2000.00,
+    "images": [
+      "img/platino.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+  {
+    "id": "R008",
+    "name": "Termostato de olla arrocera.",
+    "price": 2000.00,
+    "images": [
+      "img/termostato.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+  {
+    "id": "R009",
+    "name": "Motor nuevo para ventiladores .",
+    "price": 8000.00,
+    "images": [
+      "img/motorventilador.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Enrrollado de cobre tres velocidades montado en cajas de volas Calidad maxima."
+  },
+  {
+    "id": "R010",
+    "name": "Bujes para motor de ventilador.",
+    "price": 1000.00,
+    "images": [
+      "img/bujeventilador.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+  {
+    "id": "R011",
+    "name": "Eje para motor de ventiladores.",
+    "price": 2000.00,
+    "images": [
+      "img/ejeventilador.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+  {
+    "id": "R012",
+    "name": "Panel para cocina de inducción marca Gelect.",
+    "price": 2000.00,
+    "images": [
+      "img/panelinducción.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+  {
+    "id": "R013",
+    "name": "Transistor igtb.",
+    "price": 1500.00,
+    "images": [
+      "img/transistorigtb60.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+ {
+    "id": "R014",
+    "name": "Puente rectificador de diodos.",
+    "price": 2000.00,
+    "images": [
+      "img/puenterectificador.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+  {
+    "id": "R015",
+    "name": "Kit completo de cocina de infrarrojo.",
+    "price": 7000.00,
+    "images": [
+      "img/kitinflarrojo.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+  {
+    "id": "R016",
+    "name": "Motor de lavadora automática (de uso).",
+    "price": 8000.00,
+    "images": [
+      "img/motorlavadora.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+  {
+    "id": "R017",
+    "name": "Electroválvula para lavadora automática.",
+    "price": 5000.00,
+    "images": [
+      "img/valvula.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+  {
+    "id": "R018",
+    "name": "Presostato para lavadora automática.",
+    "price": 7000.00,
+    "images": [
+      "img/presotatolav.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+   {
+    "id": "R019",
+    "name": "Rodamiento unidireccional 6205 y 6005.",
+    "price": 5000.00,
+    "images": [
+      "img/rodamiento.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Rodamiento unidercsional para la reparación de cluches de lavadoras."
+  },
+   {
+    "id": "R020",
+    "name": "Sello de lavadora automática.",
+    "price": 5000.00,
+    "images": [
+      "img/selloscloche.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Sellos para la reparación de cloches de lavadoras automáticas."
+  },
+   {
+    "id": "R021",
+    "name": "Driver motor para lavadora automática.",
+    "price": 7000.00,
+    "images": [
+      "img/drivermotor.jpg"
+    ],
+    "category": "reparacion",
+    "warranty": "30 días",
+    "description": "Calidad y garantia en nuestro taller."
+  },
+  {
+    "id": "V001",
+    "name": "Lavadora de 10kg marca Shiwey de uso en perfecto estado",
+    "price": 65000.00,
+    "images": [
+      "img/lavadora.jpg",
+      "img/lavadora1.jpg",
+      "img/lavadora2.jpg"
+    ],
+    "category": "venta",
+    "warranty": "3 meses",
+    "description": "Comodidad y garantia en su hogar  ."
+  }
+]
